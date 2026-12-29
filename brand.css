@@ -1,0 +1,138 @@
+/* PURU Café editorial identity — type and entrance.
+   Fraunces / Noto Serif TC / DM Mono are the Google Fonts families;
+   robust system fallbacks keep the experience usable when fonts cannot load. */
+:root{
+  --brand-cream:#fff8eb;
+  --brand-pink:#efafc1;
+  --brand-rose:#a14d68;
+  --brand-cocoa:#38271f;
+  --brand-caramel:#d6a76c;
+  --serif:"Fraunces","Noto Serif TC",Georgia,"Songti TC","PMingLiU",serif;
+  --mono:"DM Mono","Courier New","Noto Sans TC","Microsoft JhengHei",monospace;
+  --chinese-serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+}
+/* Type is the shared thread between existing sections. Keep their materials,
+   3D interactions and section-specific composition until the redesign is agreed. */
+.wordmark{font-family:var(--serif);font-weight:650;letter-spacing:-.065em}
+.wordmark small{font-family:var(--mono);font-weight:500;letter-spacing:.07em}
+.topbar nav a{font-family:var(--mono);font-weight:500;letter-spacing:.02em}
+.topbar nav a small{font-family:Arial,"Noto Sans TC","Microsoft JhengHei",sans-serif;font-weight:600}
+.page-hero h1,.section-head h2,.feature-text h2,.columns h3{font-family:var(--serif);font-weight:600;letter-spacing:-.055em;line-height:.97}
+.page-hero h1{font-size:clamp(52px,8.4vw,116px)}
+.page-hero h1 small,.section-head h2 span{font-family:var(--chinese-serif);font-weight:600;letter-spacing:.015em;line-height:1.35}
+.section-head h2{font-size:clamp(43px,6.65vw,93px)}
+.feature-text h2{font-size:clamp(42px,5.7vw,78px)}
+.feature-text h3,.product-card h3,.merch-card h3{font-family:var(--chinese-serif);font-weight:650;letter-spacing:.005em;line-height:1.4}
+.eyebrow,.kind,.shop-price{font-family:var(--mono)}
+.library-intro h1,.fortune-intro h1{font-weight:450;font-optical-sizing:auto;letter-spacing:-.065em;line-height:.95}
+.library-intro h2,.fortune-intro h2,.fortune-section-head h2,.display-bottom h3{font-family:var(--chinese-serif)}
+/* Entrance: a quiet, centered print-poster composition. No interior navigation. */
+.welcome-route{background:var(--brand-cream)}
+.welcome-only{
+  min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;
+  background:radial-gradient(ellipse at 50% 58%,#fffdf6 0%,#fff9ec 48%,#f8e6d7 100%);
+  color:var(--brand-cocoa);overflow:hidden
+}
+.welcome-only:before{opacity:.2;mix-blend-mode:multiply;background:repeating-linear-gradient(104deg,#7d4d3000 0 2px,#7d4d3010 3px,#7d4d3000 4px)}
+.welcome-tools{
+  padding:13px clamp(18px,4vw,64px);min-height:56px;justify-content:space-between;align-items:center;
+  border-bottom:1px solid #8d60454b;gap:12px;flex:none
+}
+.welcome-tools .welcome-tabs{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px}
+.welcome-tabs button{
+  min-height:34px;padding:6px 10px;border:1px solid transparent!important;border-radius:2px;
+  font-family:var(--mono);font-size:13px;font-weight:500;line-height:1
+}
+.welcome-tabs button.on{border-color:#956249!important;background:#fff7ea;color:var(--brand-cocoa)}
+.welcome-tabs button:hover,#welcomeSound:hover{color:var(--brand-rose);background:#f7e1d8}
+#welcomeSound{min-height:34px;padding:6px 10px;border:1px solid #95624980;border-radius:2px;font-size:12px;font-weight:500;background:#fff7ea;color:var(--brand-cocoa)}
+.welcome-scene{
+  position:relative;display:flex;flex:1 0 auto;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;min-height:0;gap:clamp(7px,1.4vh,16px);
+  padding:clamp(18px,2.8vh,30px) 24px clamp(22px,3.4vh,40px);
+  isolation:isolate
+}
+.welcome-type{position:relative;padding:0;z-index:2;max-width:100%}
+.welcome-type .eyebrow{
+  font:500 14px/1.45 var(--mono);letter-spacing:.065em;color:#7a5141;margin:0 0 6px;min-height:21px
+}
+.welcome-type h1{
+  margin:0;line-height:1.02;font-family:var(--serif);font-weight:600;
+  font-size:clamp(65px,min(10.5vw,15vh),156px);letter-spacing:-.075em;white-space:nowrap;
+  font-optical-sizing:auto
+}
+.welcome-type h1 i{font-style:italic;color:var(--brand-rose);font-weight:450;letter-spacing:-.08em}
+.welcome-type p{
+  margin:10px 0 0;font-family:var(--chinese-serif);font-size:clamp(16px,1.8vw,22px);font-weight:600;letter-spacing:.035em;
+  line-height:1.45;color:#6b4939
+}
+.welcome-art{
+  order:0;position:relative;display:flex;justify-content:center;align-items:center;
+  width:min(88vw,560px);margin:0;isolation:isolate
+}
+.welcome-ring{
+  width:clamp(235px,min(45vh,41vw),455px);height:clamp(195px,39vh,390px);aspect-ratio:auto;
+  left:50%;top:43%;transform:translate(-50%,-50%);border-radius:51% 49% 48% 52% / 50% 54% 46% 50%;
+  background:radial-gradient(ellipse at 40% 28%,#ffe8e8 0%,#f4c3cd 54%,#e59eb4 100%);
+  border:1px solid #b76b805e;box-shadow:0 0 0 10px #f6e0d850,0 0 0 11px #c8948f40;
+  z-index:-2
+}
+.welcome-art:after{
+  width:60%;height:7%;bottom:62px;background:#a7646233;filter:blur(14px);z-index:-1
+}
+.welcome-art .mascot-button{
+  display:flex;width:min(100%,495px);max-width:none;gap:7px;align-items:center;margin:0;perspective:1000px;
+  transform:none;padding:0;border:0;background:transparent;color:var(--brand-cocoa);
+}
+.welcome-art .mascot-button:hover{transform:none;background:transparent}
+.welcome-art .mascot-button img{
+  width:100%;height:clamp(190px,40svh,418px);max-height:none;object-fit:contain;object-position:center;
+  filter:drop-shadow(8px 14px 13px #79513b40);
+}
+.welcome-art .mascot-button:hover img{filter:drop-shadow(8px 15px 13px #9d496664)}
+.mascot-entry-hint{
+  padding:10px 17px;max-width:min(92vw,420px);transform:none;
+  border:1px solid #a14d68;background:#fff9ee;color:#773c4c;border-radius:3px;
+  box-shadow:3px 3px 0 #dbabb7;font-family:var(--chinese-serif);font-weight:650;
+  font-size:clamp(14px,1.45vw,18px);line-height:1.4;letter-spacing:.01em
+}
+.mascot-entry-hint:before{border-color:#a14d68;background:#fff9ee;left:calc(50% - 6px);top:-7px}
+.welcome-marquee{
+  height:47px;color:var(--brand-cream);background:var(--brand-cocoa);border-top:1px solid #38271f;
+}
+.marquee-group{font-size:14px;font-weight:500;letter-spacing:.105em}
+.marquee-star{color:var(--brand-pink)}
+.welcome-marquee>button{
+  color:var(--brand-cream);background:var(--brand-cocoa);border-left:1px solid #d3b69f90
+}
+.welcome-marquee>button:hover{background:#634237;color:var(--brand-cream)}
+@media(max-width:760px){
+ .welcome-tools{min-height:52px;padding:10px 15px;gap:8px}
+ .welcome-tools .welcome-tabs{gap:2px}
+ .welcome-tabs button{padding:5px 6px;font-size:12px}
+ #welcomeSound{font-size:11px;padding:5px 7px}
+ .welcome-scene{gap:12px;padding:22px 15px 32px}
+ .welcome-type h1{font-size:clamp(48px,14vw,99px);line-height:1.04;letter-spacing:-.075em}
+ .welcome-type .eyebrow{font-size:13px;letter-spacing:.02em;margin-bottom:9px}
+ .welcome-type p{margin-top:7px;font-size:17px}
+ .welcome-art{width:min(88vw,440px);margin:0}
+ .welcome-art .mascot-button img{height:clamp(190px,37svh,340px);max-height:none}
+ .welcome-ring{width:min(77vw,350px);height:min(32svh,300px);top:43%}
+ .mascot-entry-hint{font-size:14px;max-width:min(87vw,350px);padding:9px 13px}
+ .welcome-marquee{height:44px}
+ .marquee-group{font-size:13px;letter-spacing:.06em}
+}
+@media(max-width:370px){
+ .welcome-tools{padding:9px 10px}
+ .welcome-tabs button{padding:5px}
+ #welcomeSound{padding:5px}
+ .welcome-type h1{font-size:clamp(43px,13.8vw,54px)}
+}
+@media(max-height:630px) and (min-width:761px){
+ .welcome-scene{padding:12px 20px 18px;gap:6px}
+ .welcome-type h1{font-size:clamp(60px,15vh,96px)}
+ .welcome-type p{margin-top:5px;font-size:16px}
+ .welcome-art .mascot-button img{height:clamp(160px,40svh,250px)}
+ .welcome-ring{height:32vh;width:35vh;min-width:185px}
+ .mascot-entry-hint{font-size:14px;padding:8px 12px}
+}
